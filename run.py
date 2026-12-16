@@ -3,6 +3,7 @@ from flask_sqlalchemy import SQLAlchemy
 from sqlalchemy import text
 from sqlalchemy.exc import IntegrityError, SQLAlchemyError
 from werkzeug.security import generate_password_hash, check_password_hash
+from authorization import register_authorization
 from config import Config
 import re
 
@@ -11,6 +12,7 @@ app.config.from_object(Config)
 
 db = SQLAlchemy(app)
 
+register_authorization(app, db)
 
 @app.get("/")
 def home():
