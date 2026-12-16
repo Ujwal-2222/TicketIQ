@@ -1,13 +1,17 @@
 import os
 from dotenv import load_dotenv
+from datetime import timedelta
 from sqlalchemy import URL
 
 load_dotenv()
 
 
 class Config:
-
+      
     SECRET_KEY = os.environ["SECRET_KEY"]
+
+    PERMANENT_SESSION_LIFETIME = timedelta(minutes=30)
+    SESSION_REFRESH_EACH_REQUEST = True
 
     SQLALCHEMY_DATABASE_URI = URL.create(
         drivername="mysql+pymysql",
