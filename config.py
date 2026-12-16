@@ -6,6 +6,9 @@ load_dotenv()
 
 
 class Config:
+
+    SECRET_KEY = os.environ["SECRET_KEY"]
+
     SQLALCHEMY_DATABASE_URI = URL.create(
         drivername="mysql+pymysql",
         username=os.getenv("DB_USER"),
@@ -16,3 +19,6 @@ class Config:
     )
 
     SQLALCHEMY_TRACK_MODIFICATIONS = False
+
+    SESSION_COOKIE_HTTPONLY = True
+    SESSION_COOKIE_SAMESITE = "Lax"
