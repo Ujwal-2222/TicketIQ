@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>TicketIQ · IT support</title>
+<link rel="stylesheet" href="style.css">
+<script defer src="app.js"></script>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs>
+<symbol id="logo" viewBox="0 0 40 40"><rect x="1" y="1" width="38" height="38" rx="12" fill="#735aff"/><path fill="white" d="M8 13a2 2 0 0 1 2-2h20a2 2 0 0 1 2 2v4a3 3 0 0 0 0 6v4a2 2 0 0 1-2 2H10a2 2 0 0 1-2-2v-4a3 3 0 0 0 0-6Z"/><path d="m15 20 3 3 7-7" fill="none" stroke="#735aff" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/></symbol>
+</defs></svg>
+<main id="auth" hidden>
+  <aside>
+    <div class="brand"><svg><use href="#logo"/></svg>TicketIQ</div>
+    <div class="hero">
+      <img width="530" height="340" src="ticket.svg" alt="">
+      <h2>IT support, <br>from <em>open to resolved.</em></h2>
+      <p>Report a problem, follow the updates and find your team’s solution in one place.</p>
+    </div>
+    <small>TicketIQ &nbsp; / &nbsp; IT service desk</small>
+  </aside>
+  <section class="access">
+    <div class="brand mobile"><svg><use href="#logo"/></svg>TicketIQ</div>
+    <form id="account">
+      <h1 id="heading">Welcome back</h1>
+      <p id="subtitle">Sign in to your TicketIQ workspace.</p>
+      <div id="nameBox" hidden><label for="name">Full name</label><input id="name" autocomplete="name" maxlength="100" placeholder="Your full name"></div>
+      <label for="email">Email address</label>
+      <input id="email" type="email" placeholder="you@company.com" autocomplete="username" required maxlength="255">
+      <label for="password">Password</label>
+      <div class="password"><input type="password" id="password" autocomplete="current-password" placeholder="Enter your password" required>
+      <button id="eye" type="button" aria-label="Show password" aria-pressed="false"><svg width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"><path d="M2 12q10-16 20 0-10 16-20 0Z"/><circle cx="12" cy="12" r="3"/><path id="slash" d="M3 3 21 21" hidden/></svg></button></div>
+      <small id="hint" hidden>Use 15–128 characters. A passphrase works well.</small>
+      <div id="notice" role="status"></div>
+      <button class="primary wide" type="submit"><span id="action">Sign in</span><span aria-hidden="true">→</span></button>
+      <div class="switch"><span id="prompt">New to TicketIQ?</span> <button type="button" class="link" id="toggle">Create an account</button></div>
+    </form>
+  </section>
+</main>
+<main id="workspace" hidden>
+  <header><div class="brand"><svg><use href="#logo"/></svg>TicketIQ</div><span id="user"></span><button id="signout">Sign out</button></header>
+  <section class="desk">
+    <div class="row"><h1 id="queueTitle">My tickets</h1><button class="primary" id="new">＋ New ticket</button></div>
+    <section id="metrics" aria-label="Ticket totals" hidden></section><p id="team" hidden></p>
+    <div class="filters"><input type="search" id="search" aria-label="Search by title or ticket number" placeholder="Search by title or ticket number"><select id="filter" aria-label="Filter by status"><option value="">All statuses</option><option value="open">Open</option><option value="assigned">Assigned</option><option value="in_progress">In progress</option><option value="resolved">Resolved</option><option value="closed">Closed</option><option value="reopened">Reopened</option></select><button id="refresh">Refresh</button></div>
+    <p id="update" role="status"></p><div id="tickets"></div>
+  </section>
+</main>
+<dialog id="modal" aria-labelledby="dialogTitle">
+  <div class="row"><h2 id="dialogTitle">New ticket</h2><button id="close" aria-label="Close">×</button></div>
+  <form id="create" hidden>
+    <label for="subject">Title</label><input id="subject" required maxlength="255" placeholder="Summarize the issue">
+    <label for="description">Description</label><textarea id="description" rows="4" maxlength="10000" required placeholder="What happened? Leave out passwords and private details."></textarea>
+    <label for="department">Department</label><select id="department" required></select>
+    <label for="priority">Priority</label><select id="priority"><option>Low</option><option selected>Medium</option><option>High</option><option>Critical</option></select>
+    <button class="primary wide" type="submit">Submit ticket</button>
+  </form>
+  <div id="details"></div><p id="error" role="alert"></p>
+</dialog>
+<noscript>Please enable JavaScript to use TicketIQ.</noscript>
+</body></html>

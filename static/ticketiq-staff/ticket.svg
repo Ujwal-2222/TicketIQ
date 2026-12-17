@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="530" height="340" viewBox="0 0 530 340">
+<defs>
+<linearGradient id="front" x2=".86" y2="1"><stop stop-color="#f7f5ff"/><stop offset="1" stop-color="#ada0ff"/></linearGradient>
+<linearGradient id="back" x2=".6" y2="1"><stop stop-color="#b099ff"/><stop offset="1" stop-color="#5c40e8"/></linearGradient>
+<linearGradient id="mint" x2=".7" y2="1"><stop stop-color="#b8ffef"/><stop offset="1" stop-color="#4ce0c8"/></linearGradient>
+<path id="card" d="M-113-78H113Q135-78 135-56V-15A15 15 0 0 0 135 15V56Q135 78 113 78H-113Q-135 78-135 56V15A15 15 0 0 0-135-15V-56Q-135-78-113-78Z"/>
+<path id="spark" d="M0-16Q2-2 16 0Q2 2 0 16Q-2 2-16 0Q-2-2 0-16"/>
+<filter id="shadow" x="-50%" y="-70%" width="200%" height="260%"><feDropShadow dx="0" dy="15" stdDeviation="12" flood-color="#0e0645" flood-opacity=".38"/></filter>
+</defs>
+<g fill="none" stroke="#bdaaff" opacity=".42">
+<ellipse cx="265" cy="165" rx="244" ry="88" transform="rotate(-19 265 165)"/>
+<ellipse cx="265" cy="165" rx="224" ry="119" transform="rotate(18 265 165)" stroke-dasharray="3 7"/>
+</g>
+<g transform="translate(261 137) rotate(12)" filter="url(#shadow)"><use href="#card" fill="url(#back)" stroke="#cfbaff" stroke-width="2"/><path d="M60-77V75" stroke="#eadfff" stroke-width="2" stroke-dasharray="6 7"/></g>
+<g transform="translate(245 180) rotate(-12)" filter="url(#shadow)">
+<use href="#card" fill="#7461e0" y="7"/><use href="#card" fill="url(#front)" stroke="#fff" stroke-width="2"/>
+<path d="M65-76V76" stroke="#8b78da" stroke-dasharray="7 7" stroke-width="2"/>
+<rect x="-104" y="-47" width="49" height="21" rx="10" fill="#6240db"/>
+<path stroke="#423080" stroke-width="10" stroke-linecap="round" d="M-99-3H27"/><path stroke="#a593ec" stroke-width="8" stroke-linecap="round" d="M-99 21H4M-99 40H-24"/>
+<path stroke="#7762d1" stroke-width="4" d="M86-48H111M86-40H111M86-27H111M86-21H111M86-10H111M86-3H111M86 9H111M86 20H111M86 26H111"/>
+</g>
+<g transform="translate(372 236)" filter="url(#shadow)">
+<circle r="49" fill="#158578" cy="5"/><circle r="49" fill="url(#mint)" stroke="#d2fff9" stroke-width="2"/>
+<path d="m-20 0 14 14 27-30" fill="none" stroke="#124b54" stroke-width="10" stroke-linecap="round" stroke-linejoin="round"/></g>
+<use href="#spark" transform="translate(83 89) scale(1.15)" fill="#abffed"/><use href="#spark" x="421" y="65" fill="#fff"/><use href="#spark" x="161" y="304" fill="#ccbcff"/>
+<circle cx="63" cy="278" r="5" fill="#a69aff"/><circle cx="475" cy="153" r="4" fill="#91f0dc"/>
+</svg>
