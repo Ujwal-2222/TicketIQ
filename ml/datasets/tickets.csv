@@ -1,0 +1,337 @@
+title,description,department,priority,split
+Missing permissions on shared drive,Several colleagues cannot finish urgent work this morning.,Access Management,high,train
+Database backup job fails,This is a nonurgent request on a spare setup.,Database Support,low,train
+Shared mailbox not updating,Several colleagues cannot finish urgent work this morning.,Email Support,high,train
+Printer fails to feed paper,It is a minor issue and my work is unaffected.,Hardware Support,low,test
+Wi-Fi drops during video calls,Several colleagues cannot finish urgent work this morning.,Network Support,high,train
+Database backup job fails,My client meeting starts soon and I have no workaround.,Database Support,high,train
+Cloud VM fails to boot,All sites are down and customer operations have stopped.,Cloud Support,critical,test
+Laptop battery will not charge,Our team is blocked and the client deadline is today.,Hardware Support,high,train
+Ethernet port has no link,This affects every site and has halted all live orders.,Network Support,critical,train
+Folder access denied,Several colleagues cannot finish urgent work this morning.,Access Management,high,train
+Browser crashes on launch,Several colleagues cannot finish urgent work this morning.,Software Support,high,train
+SQL table is locked,My client meeting starts soon and I have no workaround.,Database Support,high,train
+Azure virtual machine unavailable,Company-wide outage. Production is down with no fallback.,Cloud Support,critical,train
+MFA code rejected,This affects every site and has halted all live orders.,Access Management,critical,train
+Single sign-on fails,Only a minor inconvenience for me. No deadline affected.,Access Management,low,train
+Desktop has a broken power switch,I can work normally. Please check when convenient.,Hardware Support,low,train
+Kubernetes cluster cannot schedule pods,My client meeting starts soon and I have no workaround.,Cloud Support,high,train
+Wi-Fi shows no internet,It is a minor issue and my work is unaffected.,Network Support,low,test
+Database index rebuild stalls,This affects every site and has halted all live orders.,Database Support,critical,train
+Webcam is not detected,It slows my daily work but I have a workaround.,Hardware Support,medium,train
+Word processor cannot save documents,Only a minor inconvenience for me. No deadline affected.,Software Support,low,train
+S3 storage bucket unreachable,All sites are down and customer operations have stopped.,Cloud Support,critical,test
+Remote VPN connection keeps dropping,All sites are down and customer operations have stopped.,Network Support,critical,test
+Office internet connection is slow,I can continue using a temporary workaround today.,Network Support,medium,train
+Outgoing messages stuck in outbox,Only a minor inconvenience for me. No deadline affected.,Email Support,low,train
+Spreadsheet app freezes,Only a minor inconvenience for me. No deadline affected.,Software Support,low,train
+Outlook inbox not syncing,Company-wide outage. Production is down with no fallback.,Email Support,critical,train
+Cloud storage quota exhausted,My client meeting starts soon and I have no workaround.,Cloud Support,high,train
+VPN tunnel times out,My client meeting starts soon and I have no workaround.,Network Support,high,train
+Outlook inbox not syncing,It slows my daily work but I have a workaround.,Email Support,medium,train
+Password reset link expired,Our team is blocked and the client deadline is today.,Access Management,high,train
+Cooling fan stopped spinning,My client meeting starts soon and I have no workaround.,Hardware Support,high,train
+Spam filter blocks client email,This affects every site and has halted all live orders.,Email Support,critical,train
+S3 bucket upload fails,I can continue using a temporary workaround today.,Cloud Support,medium,train
+Reporting application shows a blank screen,My client meeting starts soon and I have no workaround.,Software Support,high,train
+Printer keeps jamming,I can continue using a temporary workaround today.,Hardware Support,medium,train
+VPN tunnel times out,This is a nonurgent request on a spare setup.,Network Support,low,train
+SQL insert returns a constraint error,Several colleagues cannot finish urgent work this morning.,Database Support,high,train
+Remote VPN connection keeps dropping,My workflow is slower but a workaround is available.,Network Support,medium,test
+SQL table is locked,This is a nonurgent request on a spare setup.,Database Support,low,train
+Reporting application shows a blank screen,This affects every site and has halted all live orders.,Software Support,critical,train
+SQL table is locked,This affects every site and has halted all live orders.,Database Support,critical,train
+Keyboard keys stick,I can work normally. Please check when convenient.,Hardware Support,low,train
+Desktop application crashes after update,This is a nonurgent request on a spare setup.,Software Support,low,train
+Login blocked by MFA prompt,All sites are down and customer operations have stopped.,Access Management,critical,test
+Kubernetes cluster cannot schedule pods,One person is affected and a backup option works.,Cloud Support,medium,train
+S3 bucket upload fails,Several colleagues cannot finish urgent work this morning.,Cloud Support,high,train
+Folder access denied,All branches are unable to serve customers. Operations have stopped.,Access Management,critical,train
+Database index rebuild stalls,One person is affected and a backup option works.,Database Support,medium,train
+S3 bucket upload fails,All branches are unable to serve customers. Operations have stopped.,Cloud Support,critical,train
+Office internet connection is slow,Several colleagues cannot finish urgent work this morning.,Network Support,high,train
+AWS container service keeps restarting,This affects every site and has halted all live orders.,Cloud Support,critical,train
+Login stuck on verification screen,One person is affected and a backup option works.,Access Management,medium,train
+Cloud load balancer unhealthy,I can work normally. Please check when convenient.,Cloud Support,low,train
+Login blocked by MFA prompt,An urgent delivery is blocked for our team today.,Access Management,high,test
+Software license activation fails,I can continue using a temporary workaround today.,Software Support,medium,train
+AWS container service keeps restarting,My client meeting starts soon and I have no workaround.,Cloud Support,high,train
+Ethernet port has no link,This is a nonurgent request on a spare setup.,Network Support,low,train
+Calendar meeting invites never arrive,My workflow is slower but a workaround is available.,Email Support,medium,test
+Router drops packets,Several colleagues cannot finish urgent work this morning.,Network Support,high,train
+Video meeting app freezes,I can work normally. Please check when convenient.,Software Support,low,train
+MySQL query times out,It is a minor issue and my work is unaffected.,Database Support,low,test
+Outlook cannot send email,It is a minor issue and my work is unaffected.,Email Support,low,test
+Password reset link expired,Only a minor inconvenience for me. No deadline affected.,Access Management,low,train
+Kubernetes cluster cannot schedule pods,This is a nonurgent request on a spare setup.,Cloud Support,low,train
+Mail delivery fails with bounce message,Company-wide outage. Production is down with no fallback.,Email Support,critical,train
+Cloud VM fails to boot,My workflow is slower but a workaround is available.,Cloud Support,medium,test
+MFA code rejected,My client meeting starts soon and I have no workaround.,Access Management,high,train
+Cloud storage quota exhausted,This affects every site and has halted all live orders.,Cloud Support,critical,train
+S3 storage bucket unreachable,It is a minor issue and my work is unaffected.,Cloud Support,low,test
+Email attachments missing,All branches are unable to serve customers. Operations have stopped.,Email Support,critical,train
+Shared mailbox not updating,I can work normally. Please check when convenient.,Email Support,low,train
+External monitor goes black,It is a minor issue and my work is unaffected.,Hardware Support,low,test
+Office internet connection is slow,I can work normally. Please check when convenient.,Network Support,low,train
+Wi-Fi shows no internet,An urgent delivery is blocked for our team today.,Network Support,high,test
+MySQL reports a deadlock,Company-wide outage. Production is down with no fallback.,Database Support,critical,train
+Mailbox is full,My client meeting starts soon and I have no workaround.,Email Support,high,train
+Account locked after sign-in attempts,All branches are unable to serve customers. Operations have stopped.,Access Management,critical,train
+Remote VPN connection keeps dropping,It is a minor issue and my work is unaffected.,Network Support,low,test
+Kubernetes cluster cannot schedule pods,This affects every site and has halted all live orders.,Cloud Support,critical,train
+Ethernet port has no link,My client meeting starts soon and I have no workaround.,Network Support,high,train
+Calendar meeting invites never arrive,An urgent delivery is blocked for our team today.,Email Support,high,test
+Spreadsheet crashes when saving,All sites are down and customer operations have stopped.,Software Support,critical,test
+VPN disconnects every five minutes,Only a minor inconvenience for me. No deadline affected.,Network Support,low,train
+Password reset link expired,It slows my daily work but I have a workaround.,Access Management,medium,train
+Keyboard keys stick,I can continue using a temporary workaround today.,Hardware Support,medium,train
+Webcam is not detected,Our team is blocked and the client deadline is today.,Hardware Support,high,train
+External monitor goes black,All sites are down and customer operations have stopped.,Hardware Support,critical,test
+Shared mailbox not updating,All branches are unable to serve customers. Operations have stopped.,Email Support,critical,train
+Database connection pool exhausted,I can continue using a temporary workaround today.,Database Support,medium,train
+Network cable connection is unstable,My client meeting starts soon and I have no workaround.,Network Support,high,train
+Network cable connection is unstable,One person is affected and a backup option works.,Network Support,medium,train
+PDF reader will not open files,My client meeting starts soon and I have no workaround.,Software Support,high,train
+Wireless network keeps disappearing,Only a minor inconvenience for me. No deadline affected.,Network Support,low,train
+Accounting software installer fails,Our team is blocked and the client deadline is today.,Software Support,high,train
+USB docking station loses power,One person is affected and a backup option works.,Hardware Support,medium,train
+S3 storage bucket unreachable,My workflow is slower but a workaround is available.,Cloud Support,medium,test
+User account disabled,Only a minor inconvenience for me. No deadline affected.,Access Management,low,train
+Software update fails during installation,All sites are down and customer operations have stopped.,Software Support,critical,test
+DNS lookup fails for internal sites,Company-wide outage. Production is down with no fallback.,Network Support,critical,train
+Laptop shuts down from overheating,Company-wide outage. Production is down with no fallback.,Hardware Support,critical,train
+Mailbox is full,One person is affected and a backup option works.,Email Support,medium,train
+Cooling fan stopped spinning,This affects every site and has halted all live orders.,Hardware Support,critical,train
+Cannot reset account password,An urgent delivery is blocked for our team today.,Access Management,high,test
+Spreadsheet app freezes,It slows my daily work but I have a workaround.,Software Support,medium,train
+PDF reader will not open files,One person is affected and a backup option works.,Software Support,medium,train
+Shared mailbox not updating,I can continue using a temporary workaround today.,Email Support,medium,train
+MySQL query times out,An urgent delivery is blocked for our team today.,Database Support,high,test
+Authenticator rejects sign-in,This is a nonurgent request on a spare setup.,Access Management,low,train
+User account disabled,Our team is blocked and the client deadline is today.,Access Management,high,train
+SQL backup fails overnight,My workflow is slower but a workaround is available.,Database Support,medium,test
+Database replication stopped,An urgent delivery is blocked for our team today.,Database Support,high,test
+Software license activation fails,Several colleagues cannot finish urgent work this morning.,Software Support,high,train
+Spreadsheet app freezes,Company-wide outage. Production is down with no fallback.,Software Support,critical,train
+Incoming email delayed,I can continue using a temporary workaround today.,Email Support,medium,train
+Authenticator rejects sign-in,One person is affected and a backup option works.,Access Management,medium,train
+Cloud storage quota exhausted,One person is affected and a backup option works.,Cloud Support,medium,train
+Folder access denied,I can work normally. Please check when convenient.,Access Management,low,train
+Printer fails to feed paper,An urgent delivery is blocked for our team today.,Hardware Support,high,test
+Laptop battery will not charge,Only a minor inconvenience for me. No deadline affected.,Hardware Support,low,train
+DNS lookup fails for internal sites,Our team is blocked and the client deadline is today.,Network Support,high,train
+Calendar invites disappear,One person is affected and a backup option works.,Email Support,medium,train
+VPN disconnects every five minutes,It slows my daily work but I have a workaround.,Network Support,medium,train
+Mailbox fails to sync,An urgent delivery is blocked for our team today.,Email Support,high,test
+Laptop overheating and frequent shutdowns,My workflow is slower but a workaround is available.,Hardware Support,medium,test
+Azure virtual machine unavailable,It slows my daily work but I have a workaround.,Cloud Support,medium,train
+Authenticator rejects sign-in,This affects every site and has halted all live orders.,Access Management,critical,train
+USB docking station loses power,This is a nonurgent request on a spare setup.,Hardware Support,low,train
+Cloud deployment is stuck,Only a minor inconvenience for me. No deadline affected.,Cloud Support,low,train
+Database replication is lagging,I can continue using a temporary workaround today.,Database Support,medium,train
+Calendar meeting invites never arrive,All sites are down and customer operations have stopped.,Email Support,critical,test
+Laptop overheating and frequent shutdowns,An urgent delivery is blocked for our team today.,Hardware Support,high,test
+Desktop application crashes after update,This affects every site and has halted all live orders.,Software Support,critical,train
+SQL table is locked,One person is affected and a backup option works.,Database Support,medium,train
+DNS requests return a timeout,All sites are down and customer operations have stopped.,Network Support,critical,test
+MFA code rejected,One person is affected and a backup option works.,Access Management,medium,train
+Account locked after sign-in attempts,Several colleagues cannot finish urgent work this morning.,Access Management,high,train
+VPN disconnects every five minutes,Company-wide outage. Production is down with no fallback.,Network Support,critical,train
+SQL query runs slowly,Our team is blocked and the client deadline is today.,Database Support,high,train
+Word processor cannot save documents,It slows my daily work but I have a workaround.,Software Support,medium,train
+Software update fails during installation,It is a minor issue and my work is unaffected.,Software Support,low,test
+Authenticator rejects sign-in,My client meeting starts soon and I have no workaround.,Access Management,high,train
+AWS instance fails health checks,I can continue using a temporary workaround today.,Cloud Support,medium,train
+Spam filter blocks client email,My client meeting starts soon and I have no workaround.,Email Support,high,train
+Cloud load balancer unhealthy,All branches are unable to serve customers. Operations have stopped.,Cloud Support,critical,train
+Desktop application crashes after update,My client meeting starts soon and I have no workaround.,Software Support,high,train
+Video meeting app freezes,All branches are unable to serve customers. Operations have stopped.,Software Support,critical,train
+DNS requests return a timeout,My workflow is slower but a workaround is available.,Network Support,medium,test
+Incoming email delayed,Several colleagues cannot finish urgent work this morning.,Email Support,high,train
+Cloud VM will not start,Company-wide outage. Production is down with no fallback.,Cloud Support,critical,train
+Laptop shuts down from overheating,It slows my daily work but I have a workaround.,Hardware Support,medium,train
+Kubernetes deployment stuck in pending state,All sites are down and customer operations have stopped.,Cloud Support,critical,test
+Spreadsheet crashes when saving,My workflow is slower but a workaround is available.,Software Support,medium,test
+Spam filter blocks client email,One person is affected and a backup option works.,Email Support,medium,train
+Cannot reset account password,All sites are down and customer operations have stopped.,Access Management,critical,test
+User account disabled,It slows my daily work but I have a workaround.,Access Management,medium,train
+Access denied to project folder,An urgent delivery is blocked for our team today.,Access Management,high,test
+Video meeting app freezes,Several colleagues cannot finish urgent work this morning.,Software Support,high,train
+Printer fails to feed paper,All sites are down and customer operations have stopped.,Hardware Support,critical,test
+Accounting software installer fails,Company-wide outage. Production is down with no fallback.,Software Support,critical,train
+Mail delivery fails with bounce message,It slows my daily work but I have a workaround.,Email Support,medium,train
+Cannot reset account password,My workflow is slower but a workaround is available.,Access Management,medium,test
+DNS requests return a timeout,It is a minor issue and my work is unaffected.,Network Support,low,test
+External monitor goes black,An urgent delivery is blocked for our team today.,Hardware Support,high,test
+Incoming email delayed,All branches are unable to serve customers. Operations have stopped.,Email Support,critical,train
+MySQL reports a deadlock,Only a minor inconvenience for me. No deadline affected.,Database Support,low,train
+Kubernetes deployment stuck in pending state,It is a minor issue and my work is unaffected.,Cloud Support,low,test
+Mailbox fails to sync,It is a minor issue and my work is unaffected.,Email Support,low,test
+Wi-Fi shows no internet,All sites are down and customer operations have stopped.,Network Support,critical,test
+Mailbox fails to sync,All sites are down and customer operations have stopped.,Email Support,critical,test
+Laptop overheating and frequent shutdowns,It is a minor issue and my work is unaffected.,Hardware Support,low,test
+Outlook cannot send email,An urgent delivery is blocked for our team today.,Email Support,high,test
+Accounting software installer fails,Only a minor inconvenience for me. No deadline affected.,Software Support,low,train
+SQL backup fails overnight,It is a minor issue and my work is unaffected.,Database Support,low,test
+SQL query runs slowly,It slows my daily work but I have a workaround.,Database Support,medium,train
+MFA code rejected,This is a nonurgent request on a spare setup.,Access Management,low,train
+Wi-Fi drops during video calls,All branches are unable to serve customers. Operations have stopped.,Network Support,critical,train
+Database backup job fails,One person is affected and a backup option works.,Database Support,medium,train
+External monitor goes black,My workflow is slower but a workaround is available.,Hardware Support,medium,test
+Cloud deployment is stuck,Our team is blocked and the client deadline is today.,Cloud Support,high,train
+Cooling fan stopped spinning,One person is affected and a backup option works.,Hardware Support,medium,train
+Word processor cannot save documents,Company-wide outage. Production is down with no fallback.,Software Support,critical,train
+Monitor flickers,My client meeting starts soon and I have no workaround.,Hardware Support,high,train
+Keyboard keys stick,All branches are unable to serve customers. Operations have stopped.,Hardware Support,critical,train
+Desktop application crashes after update,One person is affected and a backup option works.,Software Support,medium,train
+Access denied to project folder,My workflow is slower but a workaround is available.,Access Management,medium,test
+Video meeting app freezes,I can continue using a temporary workaround today.,Software Support,medium,train
+Database replication is lagging,I can work normally. Please check when convenient.,Database Support,low,train
+Spreadsheet crashes when saving,It is a minor issue and my work is unaffected.,Software Support,low,test
+PDF reader will not open files,This is a nonurgent request on a spare setup.,Software Support,low,train
+Calendar invites disappear,This is a nonurgent request on a spare setup.,Email Support,low,train
+Outlook cannot send email,All sites are down and customer operations have stopped.,Email Support,critical,test
+Password reset link expired,Company-wide outage. Production is down with no fallback.,Access Management,critical,train
+Access denied to project folder,It is a minor issue and my work is unaffected.,Access Management,low,test
+Database connection pool exhausted,Several colleagues cannot finish urgent work this morning.,Database Support,high,train
+Cloud VM will not start,Only a minor inconvenience for me. No deadline affected.,Cloud Support,low,train
+Database replication stopped,My workflow is slower but a workaround is available.,Database Support,medium,test
+Missing permissions on shared drive,I can work normally. Please check when convenient.,Access Management,low,train
+Webcam is not detected,Company-wide outage. Production is down with no fallback.,Hardware Support,critical,train
+User account disabled,Company-wide outage. Production is down with no fallback.,Access Management,critical,train
+SQL query runs slowly,Company-wide outage. Production is down with no fallback.,Database Support,critical,train
+Printer keeps jamming,All branches are unable to serve customers. Operations have stopped.,Hardware Support,critical,train
+Cloud VM fails to boot,An urgent delivery is blocked for our team today.,Cloud Support,high,test
+Monitor flickers,One person is affected and a backup option works.,Hardware Support,medium,train
+Laptop battery will not charge,It slows my daily work but I have a workaround.,Hardware Support,medium,train
+Spam filter blocks client email,This is a nonurgent request on a spare setup.,Email Support,low,train
+AWS instance fails health checks,Several colleagues cannot finish urgent work this morning.,Cloud Support,high,train
+VPN tunnel times out,One person is affected and a backup option works.,Network Support,medium,train
+PDF export freezes the application,An urgent delivery is blocked for our team today.,Software Support,high,test
+Azure virtual machine unavailable,Only a minor inconvenience for me. No deadline affected.,Cloud Support,low,train
+Kubernetes deployment stuck in pending state,My workflow is slower but a workaround is available.,Cloud Support,medium,test
+Cloud VM will not start,It slows my daily work but I have a workaround.,Cloud Support,medium,train
+Database restore fails,Only a minor inconvenience for me. No deadline affected.,Database Support,low,train
+Login blocked by MFA prompt,My workflow is slower but a workaround is available.,Access Management,medium,test
+Azure virtual machine unavailable,Our team is blocked and the client deadline is today.,Cloud Support,high,train
+Account locked after sign-in attempts,I can continue using a temporary workaround today.,Access Management,medium,train
+Database index rebuild stalls,This is a nonurgent request on a spare setup.,Database Support,low,train
+VPN tunnel times out,This affects every site and has halted all live orders.,Network Support,critical,train
+Calendar invites disappear,My client meeting starts soon and I have no workaround.,Email Support,high,train
+Outgoing messages stuck in outbox,Company-wide outage. Production is down with no fallback.,Email Support,critical,train
+Cannot reset account password,It is a minor issue and my work is unaffected.,Access Management,low,test
+Missing permissions on shared drive,All branches are unable to serve customers. Operations have stopped.,Access Management,critical,train
+Calendar invites disappear,This affects every site and has halted all live orders.,Email Support,critical,train
+Cooling fan stopped spinning,This is a nonurgent request on a spare setup.,Hardware Support,low,train
+Single sign-on fails,Our team is blocked and the client deadline is today.,Access Management,high,train
+Desktop has a broken power switch,Several colleagues cannot finish urgent work this morning.,Hardware Support,high,train
+PDF export freezes the application,My workflow is slower but a workaround is available.,Software Support,medium,test
+Login stuck on verification screen,This affects every site and has halted all live orders.,Access Management,critical,train
+DNS lookup fails for internal sites,Only a minor inconvenience for me. No deadline affected.,Network Support,low,train
+Keyboard keys stick,Several colleagues cannot finish urgent work this morning.,Hardware Support,high,train
+Router drops packets,I can work normally. Please check when convenient.,Network Support,low,train
+SQL insert returns a constraint error,I can continue using a temporary workaround today.,Database Support,medium,train
+Remote VPN connection keeps dropping,An urgent delivery is blocked for our team today.,Network Support,high,test
+Printer keeps jamming,I can work normally. Please check when convenient.,Hardware Support,low,train
+Laptop shuts down from overheating,Our team is blocked and the client deadline is today.,Hardware Support,high,train
+DNS requests return a timeout,An urgent delivery is blocked for our team today.,Network Support,high,test
+Mail delivery fails with bounce message,Our team is blocked and the client deadline is today.,Email Support,high,train
+Mailbox is full,This affects every site and has halted all live orders.,Email Support,critical,train
+Database connection pool exhausted,All branches are unable to serve customers. Operations have stopped.,Database Support,critical,train
+Calendar meeting invites never arrive,It is a minor issue and my work is unaffected.,Email Support,low,test
+Cloud storage quota exhausted,This is a nonurgent request on a spare setup.,Cloud Support,low,train
+Browser crashes on launch,All branches are unable to serve customers. Operations have stopped.,Software Support,critical,train
+Email attachments missing,Several colleagues cannot finish urgent work this morning.,Email Support,high,train
+SQL insert returns a constraint error,All branches are unable to serve customers. Operations have stopped.,Database Support,critical,train
+Spreadsheet crashes when saving,An urgent delivery is blocked for our team today.,Software Support,high,test
+SQL query runs slowly,Only a minor inconvenience for me. No deadline affected.,Database Support,low,train
+Email attachments missing,I can continue using a temporary workaround today.,Email Support,medium,train
+Wi-Fi drops during video calls,I can continue using a temporary workaround today.,Network Support,medium,train
+Software license activation fails,I can work normally. Please check when convenient.,Software Support,low,train
+Login blocked by MFA prompt,It is a minor issue and my work is unaffected.,Access Management,low,test
+MySQL query times out,All sites are down and customer operations have stopped.,Database Support,critical,test
+Outlook inbox not syncing,Only a minor inconvenience for me. No deadline affected.,Email Support,low,train
+Office internet connection is slow,All branches are unable to serve customers. Operations have stopped.,Network Support,critical,train
+AWS container service keeps restarting,One person is affected and a backup option works.,Cloud Support,medium,train
+Desktop has a broken power switch,All branches are unable to serve customers. Operations have stopped.,Hardware Support,critical,train
+Browser crashes on launch,I can continue using a temporary workaround today.,Software Support,medium,train
+Wireless network keeps disappearing,Company-wide outage. Production is down with no fallback.,Network Support,critical,train
+Outgoing messages stuck in outbox,It slows my daily work but I have a workaround.,Email Support,medium,train
+Cloud deployment is stuck,It slows my daily work but I have a workaround.,Cloud Support,medium,train
+Access denied to project folder,All sites are down and customer operations have stopped.,Access Management,critical,test
+Mailbox is full,This is a nonurgent request on a spare setup.,Email Support,low,train
+Cloud load balancer unhealthy,Several colleagues cannot finish urgent work this morning.,Cloud Support,high,train
+Outlook inbox not syncing,Our team is blocked and the client deadline is today.,Email Support,high,train
+Wi-Fi drops during video calls,I can work normally. Please check when convenient.,Network Support,low,train
+Database restore fails,Company-wide outage. Production is down with no fallback.,Database Support,critical,train
+PDF export freezes the application,All sites are down and customer operations have stopped.,Software Support,critical,test
+Laptop shuts down from overheating,Only a minor inconvenience for me. No deadline affected.,Hardware Support,low,train
+Database restore fails,Our team is blocked and the client deadline is today.,Database Support,high,train
+Laptop overheating and frequent shutdowns,All sites are down and customer operations have stopped.,Hardware Support,critical,test
+Database replication is lagging,All branches are unable to serve customers. Operations have stopped.,Database Support,critical,train
+Database index rebuild stalls,My client meeting starts soon and I have no workaround.,Database Support,high,train
+MySQL reports a deadlock,It slows my daily work but I have a workaround.,Database Support,medium,train
+Reporting application shows a blank screen,This is a nonurgent request on a spare setup.,Software Support,low,train
+Printer keeps jamming,Several colleagues cannot finish urgent work this morning.,Hardware Support,high,train
+Mail delivery fails with bounce message,Only a minor inconvenience for me. No deadline affected.,Email Support,low,train
+Spreadsheet app freezes,Our team is blocked and the client deadline is today.,Software Support,high,train
+Software update fails during installation,My workflow is slower but a workaround is available.,Software Support,medium,test
+Network cable connection is unstable,This is a nonurgent request on a spare setup.,Network Support,low,train
+PDF export freezes the application,It is a minor issue and my work is unaffected.,Software Support,low,test
+Router drops packets,I can continue using a temporary workaround today.,Network Support,medium,train
+Database replication stopped,It is a minor issue and my work is unaffected.,Database Support,low,test
+Cloud load balancer unhealthy,I can continue using a temporary workaround today.,Cloud Support,medium,train
+Outlook cannot send email,My workflow is slower but a workaround is available.,Email Support,medium,test
+Accounting software installer fails,It slows my daily work but I have a workaround.,Software Support,medium,train
+Monitor flickers,This affects every site and has halted all live orders.,Hardware Support,critical,train
+Word processor cannot save documents,Our team is blocked and the client deadline is today.,Software Support,high,train
+Single sign-on fails,Company-wide outage. Production is down with no fallback.,Access Management,critical,train
+VPN disconnects every five minutes,Our team is blocked and the client deadline is today.,Network Support,high,train
+SQL backup fails overnight,All sites are down and customer operations have stopped.,Database Support,critical,test
+S3 bucket upload fails,I can work normally. Please check when convenient.,Cloud Support,low,train
+Wireless network keeps disappearing,It slows my daily work but I have a workaround.,Network Support,medium,train
+MySQL query times out,My workflow is slower but a workaround is available.,Database Support,medium,test
+Wireless network keeps disappearing,Our team is blocked and the client deadline is today.,Network Support,high,train
+Incoming email delayed,I can work normally. Please check when convenient.,Email Support,low,train
+SQL backup fails overnight,An urgent delivery is blocked for our team today.,Database Support,high,test
+Missing permissions on shared drive,I can continue using a temporary workaround today.,Access Management,medium,train
+Ethernet port has no link,One person is affected and a backup option works.,Network Support,medium,train
+SQL insert returns a constraint error,I can work normally. Please check when convenient.,Database Support,low,train
+Outgoing messages stuck in outbox,Our team is blocked and the client deadline is today.,Email Support,high,train
+Email attachments missing,I can work normally. Please check when convenient.,Email Support,low,train
+Webcam is not detected,Only a minor inconvenience for me. No deadline affected.,Hardware Support,low,train
+Cloud VM will not start,Our team is blocked and the client deadline is today.,Cloud Support,high,train
+AWS instance fails health checks,All branches are unable to serve customers. Operations have stopped.,Cloud Support,critical,train
+Wi-Fi shows no internet,My workflow is slower but a workaround is available.,Network Support,medium,test
+Folder access denied,I can continue using a temporary workaround today.,Access Management,medium,train
+MySQL reports a deadlock,Our team is blocked and the client deadline is today.,Database Support,high,train
+Network cable connection is unstable,This affects every site and has halted all live orders.,Network Support,critical,train
+Laptop battery will not charge,Company-wide outage. Production is down with no fallback.,Hardware Support,critical,train
+Mailbox fails to sync,My workflow is slower but a workaround is available.,Email Support,medium,test
+Database restore fails,It slows my daily work but I have a workaround.,Database Support,medium,train
+PDF reader will not open files,This affects every site and has halted all live orders.,Software Support,critical,train
+Kubernetes deployment stuck in pending state,An urgent delivery is blocked for our team today.,Cloud Support,high,test
+AWS container service keeps restarting,This is a nonurgent request on a spare setup.,Cloud Support,low,train
+Desktop has a broken power switch,I can continue using a temporary workaround today.,Hardware Support,medium,train
+Browser crashes on launch,I can work normally. Please check when convenient.,Software Support,low,train
+USB docking station loses power,This affects every site and has halted all live orders.,Hardware Support,critical,train
+Router drops packets,All branches are unable to serve customers. Operations have stopped.,Network Support,critical,train
+S3 storage bucket unreachable,An urgent delivery is blocked for our team today.,Cloud Support,high,test
+USB docking station loses power,My client meeting starts soon and I have no workaround.,Hardware Support,high,train
+Single sign-on fails,It slows my daily work but I have a workaround.,Access Management,medium,train
+Database replication is lagging,Several colleagues cannot finish urgent work this morning.,Database Support,high,train
+AWS instance fails health checks,I can work normally. Please check when convenient.,Cloud Support,low,train
+Reporting application shows a blank screen,One person is affected and a backup option works.,Software Support,medium,train
+Login stuck on verification screen,My client meeting starts soon and I have no workaround.,Access Management,high,train
+Account locked after sign-in attempts,I can work normally. Please check when convenient.,Access Management,low,train
+Software license activation fails,All branches are unable to serve customers. Operations have stopped.,Software Support,critical,train
+DNS lookup fails for internal sites,It slows my daily work but I have a workaround.,Network Support,medium,train
+Monitor flickers,This is a nonurgent request on a spare setup.,Hardware Support,low,train
+Software update fails during installation,An urgent delivery is blocked for our team today.,Software Support,high,test
+Cloud VM fails to boot,It is a minor issue and my work is unaffected.,Cloud Support,low,test
+Printer fails to feed paper,My workflow is slower but a workaround is available.,Hardware Support,medium,test
+Database connection pool exhausted,I can work normally. Please check when convenient.,Database Support,low,train
+Database replication stopped,All sites are down and customer operations have stopped.,Database Support,critical,test
+Database backup job fails,This affects every site and has halted all live orders.,Database Support,critical,train
+Login stuck on verification screen,This is a nonurgent request on a spare setup.,Access Management,low,train
+Cloud deployment is stuck,Company-wide outage. Production is down with no fallback.,Cloud Support,critical,train
