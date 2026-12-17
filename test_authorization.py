@@ -12,11 +12,17 @@ from authorization import register_authorization
 
 
 class AccessTests(unittest.TestCase):
+    def _close_test_database(self, app):
+        with app.app_context():
+            self.db.session.remove()
+            self.db.engine.dispose()
+
     def setUp(self):
         app = Flask(__name__)
         app.config.update(TESTING=True, SECRET_KEY=secrets.token_hex(32),
                           SQLALCHEMY_DATABASE_URI="sqlite:///:memory:")
         self.db = SQLAlchemy(app)
+        self.addCleanup(self._close_test_database, app)
         register_authorization(app, self.db)
         self.client = app.test_client()
         self.app = app
