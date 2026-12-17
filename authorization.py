@@ -85,4 +85,6 @@ def register_authorization(app, db):
             counts[row["role"]] = row["total"]
         return jsonify(success=True, active_users_by_role=counts)
 
+    from ticket_routes import register_ticket_routes
+    register_ticket_routes(api, db, roles_required)
     app.register_blueprint(api)

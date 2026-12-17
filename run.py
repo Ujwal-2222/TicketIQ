@@ -50,10 +50,8 @@ def get_departments():
         "departments": departments
     }), 200
 
-
 @app.post("/register")
 def register():
-
     data = request.get_json(silent=True)
 
     if not isinstance(data, dict):
@@ -96,6 +94,72 @@ def register():
             "success": False,
             "message": "Invalid email address"
         }), 400
+
+    # Validate password length
+    if not 15 <= len(password) <= 128:
+        return jsonify({
+            "success": False,
+            "message": "Password must contain 15 to 128 characters"
+        }), 400
+
+    try:
+        # Check for duplicate email
+        query = text("""
+            SELECT user_id
+            FROM users
+            WHERE email = :email
+        """)
+
+        existing_user = db.session.execute(
+            query, {"email": email}
+        ).first()
+
+        if existing_user:
+            return jsonify({
+                "success": False,
+                "message": "Email already registered"
+            }), 409
+
+        # Hash the password
+        hashed_password = generate_password_hash(password)
+
+        # Insert user into MySQL
+        insert_query = text("""
+            INSERT INTO users
+            (full_name, email, password_hash, role)
+            VALUES
+            (:full_name, :email, :password_hash, 'employee')
+        """)
+
+        db.session.execute(insert_query, {
+            "full_name": full_name,
+            "email": email,
+            "password_hash": hashed_password
+        })
+
+        db.session.commit()
+
+        return jsonify({
+            "success": True,
+            "message": "User registered successfully"
+        }), 201
+
+    except IntegrityError:
+        db.session.rollback()
+
+        return jsonify({
+            "success": False,
+            "message": "Registration conflicts with existing data"
+        }), 409
+
+    except SQLAlchemyError:
+        db.session.rollback()
+
+        return jsonify({
+            "success": False,
+            "message": "Database operation failed"
+        }), 500
+
     
 @app.post("/login")
 def login():
