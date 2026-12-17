@@ -111,6 +111,27 @@ def register_ticket_routes(api, db, roles_required):
         db.session.commit()
         return jsonify(success=True, ticket_id=tid, message=message, **extra), code
 
+    def least_busy(department):
+        # create_ticket holds the department lock until commit. Use current
+        # reads on MySQL even when authentication opened an earlier snapshot.
+        if department is None:
+            return None
+        ids = execute("""
+            SELECT user_id FROM users
+            WHERE department_id=:d AND role='support_engineer' AND is_active=1
+            ORDER BY user_id
+        """ + lock(), d=department).scalars().all()
+        if not ids:
+            return None
+        loads = {uid: 0 for uid in ids}
+        for uid in ids:
+            active = execute("""
+                SELECT ticket_id FROM tickets WHERE assigned_to=:uid
+                AND status IN ('open','assigned','in_progress','reopened')
+            """ + lock(), uid=uid).scalars()
+            loads[uid] = sum(1 for _ in active)
+        return min(ids, key=lambda uid: (loads[uid], uid))
+
     @api.post("/tickets")
     @roles_required(*ALL)
     def create_ticket():
@@ -126,6 +147,7 @@ def register_ticket_routes(api, db, roles_required):
             if not execute("SELECT department_id FROM departments WHERE department_id=:d"
                            + lock(), d=department).first():
                 raise TicketError("Unknown department")
+        engineer = least_busy(department)
         result = execute("""
             INSERT INTO tickets
                 (title, description, created_by, department_id, priority, status)
@@ -134,6 +156,13 @@ def register_ticket_routes(api, db, roles_required):
                 department=department, priority=priority)
         tid = result.lastrowid
         history(tid, "created", new="open")
+        if engineer is not None:
+            execute("UPDATE tickets SET assigned_to=:uid WHERE ticket_id=:tid",
+                    uid=engineer, tid=tid)
+            history(tid, "assigned_to", new=engineer)
+            transition({"ticket_id": tid, "status": "open"}, "assigned")
+            return saved(tid, "Ticket automatically assigned", 201,
+                         status="assigned", assigned_to=engineer)
         return saved(tid, "Ticket created", 201, status="open")
 
     @api.get("/tickets/<int:tid>")

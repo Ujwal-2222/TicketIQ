@@ -47,3 +47,61 @@
     }
   };
 })();
+
+(() => {
+  const form=byId("create"), title=byId("subject"), desc=byId("description");
+  const check=element("button","Check similar tickets");
+  check.type="button";
+  check.style.marginTop="14px";
+  check.style.width="100%";
+  const results=element("div","");
+  results.setAttribute("aria-live","polite");
+  desc.after(check,results);
+  let revision=0;
+  function resetMatches(){
+    revision++;
+    check.disabled=false;
+    results.replaceChildren();
+  }
+  form.addEventListener("reset",resetMatches);
+  title.addEventListener("input",resetMatches);
+  desc.addEventListener("input",resetMatches);
+  check.onclick=async()=>{
+    if(!title.reportValidity()) return;
+    const id=++revision;
+    check.disabled=true;
+    results.textContent="Checking your recent tickets…";
+    try {
+      const data=await api("/tickets/similar",{title:title.value,description:desc.value});
+      if(id!==revision) return;
+      results.replaceChildren(element("p",data.matches.length?
+        "Matches from your last 200 tickets. You can still submit a separate issue.":
+        "No close matches in your last 200 tickets."));
+      for(const item of data.matches){
+        const card=element("section","","tools");
+        card.append(element("strong",item.possible_duplicate?"Possible duplicate":"Similar ticket"),
+          element("p","#"+item.ticket_id+" · "+item.title),
+          element("small",label(item.status)+" · "+Math.round(item.score*100)+"% text similarity"));
+        const view=element("button","View ticket #"+item.ticket_id);
+        view.type="button";
+        view.onclick=async()=>{
+          view.disabled=true;
+          try{
+            const response=await api("/tickets/"+item.ticket_id);
+            if(id!==revision) return;
+            card.append(element("p",response.ticket.description));
+            const latest=response.resolutions.at(-1);
+            if(latest && ["resolved","closed"].includes(response.ticket.status)){
+              card.append(element("strong","Previous resolution"),element("p",latest.resolution_text));
+            }
+            view.remove();
+          }catch(err){view.disabled=false;view.textContent="Retry viewing ticket";}
+        };
+        card.append(view);
+        results.append(card);
+      }
+    }catch(err){if(id===revision) results.textContent=err.message;}
+    finally{if(id===revision) check.disabled=false;}
+  };
+})();
+

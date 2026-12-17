@@ -42,6 +42,7 @@ function passwordVisibility(visible) {
 function showAuth(signup, message="", good=false) {
   version++;
   role=null;
+  window.dispatchEvent(new Event("ticketiq-reset"));
   engineers=[];
   departments=[];
   byId("metrics").replaceChildren();
@@ -251,6 +252,7 @@ async function loadTickets(message="") {
     if (current !== version) return;
     tickets = data.tickets;
     overview(summary?.active_users_by_role);
+    window.dispatchEvent(new Event("ticketiq-loaded"));
     render(message);
   } catch (err) {
     if(seq!==requestNo || current!==version) return;
@@ -344,7 +346,9 @@ byId("create").onsubmit = async event => {
     });
     dialog.close();
     byId("search").value = byId("filter").value = "";
-    await loadTickets("Ticket #"+result.ticket_id+" created.");
+    const outcome = result.status === "assigned"
+      ? " automatically assigned." : " open and awaiting assignment.";
+    await loadTickets("Ticket #"+result.ticket_id+outcome);
   } catch (err) { byId("error").textContent = err.message; }
   finally { submit.disabled = byId("close").disabled = false; dialog.oncancel = null; }
 };

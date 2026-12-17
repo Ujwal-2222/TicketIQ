@@ -89,4 +89,6 @@ def register_authorization(app, db):
     register_ticket_routes(api, db, roles_required)
     from ticket_suggestions import register_suggestions
     register_suggestions(api, roles_required)
+    from ticket_metrics import register_metrics
+    register_metrics(api, db, roles_required)
     app.register_blueprint(api)

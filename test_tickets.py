@@ -62,12 +62,88 @@ class TicketTests(unittest.TestCase):
 
     def assign(self):
         self.create()
+        row = self.call(1, "GET", "/tickets/1", 200)["ticket"]
+        self.assertEqual((row["status"], row["assigned_to"]), ("assigned", 4))
+
+    def test_balances_work_and_records_history(self):
+        self.assign()
+        for expected in (7, 4):
+            result = self.call(1, "POST", "/tickets", 201, self.sample)
+            self.assertEqual(result["assigned_to"], expected)
+        events = self.call(1, "GET", "/tickets/1/history", 200)["history"]
+        self.assertEqual([e["action"] for e in events], ["created", "assigned_to", "status"])
+
+    def test_completed_work_does_not_count(self):
+        self.assign()
+        self.resolve()
+        self.assertEqual(self.call(1, "POST", "/tickets", 201, self.sample)["assigned_to"], 4)
+
+    def test_reopened_counts(self):
+        self.assign()
+        self.resolve()
+        self.call(1, "PATCH", "/tickets/1/status", 200, {"status": "reopened"})
+        self.assertEqual(self.call(1, "POST", "/tickets", 201, self.sample)["assigned_to"], 7)
+
+    def test_no_matching_engineer(self):
+        with self.app.app_context():
+            self.db.session.execute(text("UPDATE users SET is_active=0 WHERE user_id IN (4,7)"))
+            self.db.session.commit()
+        self.create()
+        row = self.call(1, "GET", "/tickets/1", 200)["ticket"]
+        self.assertEqual((row["status"], row["assigned_to"]), ("open", None))
+
+    def test_manual_assignment_without_department(self):
+        result = self.call(1, "POST", "/tickets", 201, dict(title="Help", description="Cannot work"))
+        self.assertEqual(result["status"], "open")
         self.call(3, "POST", "/tickets/1/assign", 200, {"engineer_id": 4})
 
     def resolve(self):
         self.call(4, "PATCH", "/tickets/1/status", 200, {"status": "in_progress"})
         return self.call(4, "POST", "/tickets/1/resolve", 200,
                          {"resolution_text": "Updated client and verified connection."})
+
+    def test_similar_private_read_only(self):
+        self.create()
+        for uid in (None, 6):
+            self.call(uid, "POST", "/tickets/similar", 401, self.sample)
+        self.assertEqual(self.call(2, "POST", "/tickets/similar", 200, self.sample)["matches"], [])
+        hits = self.call(1, "POST", "/tickets/similar", 200, self.sample)["matches"]
+        self.assertTrue(hits[0]["possible_duplicate"])
+        self.assertEqual(self.call(1, "GET", "/tickets/mine", 200)["count"], 1)
+
+    def test_similar_resolved(self):
+        self.assign()
+        self.resolve()
+        hits = self.call(1, "POST", "/tickets/similar", 200, self.sample)["matches"]
+        self.assertFalse(hits[0]["possible_duplicate"])
+
+    def test_similar_input(self):
+        self.create()
+        self.call(1, "POST", "/tickets/similar", 400, {"title": " "})
+        other = {"title":"Printer jam in finance"}
+        self.assertEqual(self.call(1, "POST", "/tickets/similar", 200, other)["matches"], [])
+
+    def test_metrics_access(self):
+        for uid, code in [(None,401),(1,403),(4,403),(6,401)]:
+            self.call(uid, "GET", "/admin/analytics", code)
+        self.assertEqual(self.call(3, "GET", "/admin/analytics", 200)["records"], [])
+
+    def test_metrics_latest_resolution(self):
+        self.assign()
+        self.resolve()
+        self.call(1, "POST", "/tickets/1/feedback", 200, {"rating": 2})
+        def report():
+            rows = self.call(3, "GET", "/admin/analytics", 200)["records"]
+            self.assertEqual(len(rows), 1)
+            return rows[0]
+        self.assertEqual(report()["rating"], 2)
+        self.call(1, "PATCH", "/tickets/1/status", 200, {"status":"reopened"})
+        self.assertIsNone(report()["minutes"])
+        self.assertIsNone(report()["rating"])
+        self.resolve()
+        self.call(1, "POST", "/tickets/1/feedback", 200, {"rating": 5})
+        self.call(1, "PATCH", "/tickets/1/status", 200, {"status":"closed"})
+        self.assertEqual(report()["rating"], 5)
 
     def test_full_lifecycle(self):
         self.assign()
