@@ -1,0 +1,21 @@
+digraph TicketIQ {
+ graph [rankdir=LR,bgcolor="#F7F8FC",pad=0.32,nodesep=.45,ranksep=.8, fontname="DejaVu Sans",dpi=165]
+ node [shape=plain,fontname="DejaVu Sans",fontsize=13,fontcolor="#263354"]
+ edge [fontname="DejaVu Sans",fontsize=10,fontcolor="#425372",color="#8495B0",penwidth=1.4,arrowsize=.7]
+d [label=<<TABLE BORDER="0" CELLBORDER="0" CELLSPACING="0" CELLPADDING="9" BGCOLOR="white"><TR><TD ALIGN="LEFT" BGCOLOR="#1E294A"><FONT COLOR="white"><B>departments</B></FONT></TD></TR><TR><TD PORT="f0" ALIGN="LEFT" BGCOLOR="white">PK  department_id</TD></TR><TR><TD PORT="f1" ALIGN="LEFT" BGCOLOR="#EFF1F9">department_name</TD></TR><TR><TD PORT="f2" ALIGN="LEFT" BGCOLOR="white">description</TD></TR></TABLE>>]
+u [label=<<TABLE BORDER="0" CELLBORDER="0" CELLSPACING="0" CELLPADDING="9" BGCOLOR="white"><TR><TD ALIGN="LEFT" BGCOLOR="#4435A3"><FONT COLOR="white"><B>users</B></FONT></TD></TR><TR><TD PORT="f0" ALIGN="LEFT" BGCOLOR="white">PK  user_id</TD></TR><TR><TD PORT="f1" ALIGN="LEFT" BGCOLOR="#EFF1F9">full_name, email</TD></TR><TR><TD PORT="f2" ALIGN="LEFT" BGCOLOR="white">role, is_active</TD></TR><TR><TD PORT="f3" ALIGN="LEFT" BGCOLOR="#EFF1F9">department_id</TD></TR></TABLE>>]
+i [label=<<TABLE BORDER="0" CELLBORDER="0" CELLSPACING="0" CELLPADDING="9" BGCOLOR="white"><TR><TD ALIGN="LEFT" BGCOLOR="#066C64"><FONT COLOR="white"><B>incidents</B></FONT></TD></TR><TR><TD PORT="f0" ALIGN="LEFT" BGCOLOR="white">PK  incident_id</TD></TR><TR><TD PORT="f1" ALIGN="LEFT" BGCOLOR="#EFF1F9">severity, status</TD></TR><TR><TD PORT="f2" ALIGN="LEFT" BGCOLOR="white">department_id</TD></TR><TR><TD PORT="f3" ALIGN="LEFT" BGCOLOR="#EFF1F9">detected_at, resolved_at</TD></TR></TABLE>>]
+t [label=<<TABLE BORDER="0" CELLBORDER="0" CELLSPACING="0" CELLPADDING="9" BGCOLOR="white"><TR><TD ALIGN="LEFT" BGCOLOR="#4435A3"><FONT COLOR="white"><B>tickets</B></FONT></TD></TR><TR><TD PORT="f0" ALIGN="LEFT" BGCOLOR="white">PK  ticket_id</TD></TR><TR><TD PORT="f1" ALIGN="LEFT" BGCOLOR="#EFF1F9">title, description</TD></TR><TR><TD PORT="f2" ALIGN="LEFT" BGCOLOR="white">department_id</TD></TR><TR><TD PORT="f3" ALIGN="LEFT" BGCOLOR="#EFF1F9">created_by</TD></TR><TR><TD PORT="f4" ALIGN="LEFT" BGCOLOR="white">assigned_to</TD></TR><TR><TD PORT="f5" ALIGN="LEFT" BGCOLOR="#EFF1F9">priority, status</TD></TR><TR><TD PORT="f6" ALIGN="LEFT" BGCOLOR="white">created_at, resolved_at</TD></TR></TABLE>>]
+h [label=<<TABLE BORDER="0" CELLBORDER="0" CELLSPACING="0" CELLPADDING="9" BGCOLOR="white"><TR><TD ALIGN="LEFT" BGCOLOR="#066C64"><FONT COLOR="white"><B>ticket_history</B></FONT></TD></TR><TR><TD PORT="f0" ALIGN="LEFT" BGCOLOR="white">PK  history_id</TD></TR><TR><TD PORT="f1" ALIGN="LEFT" BGCOLOR="#EFF1F9">ticket_id</TD></TR><TR><TD PORT="f2" ALIGN="LEFT" BGCOLOR="white">changed_by</TD></TR><TR><TD PORT="f3" ALIGN="LEFT" BGCOLOR="#EFF1F9">action, changed_at</TD></TR><TR><TD PORT="f4" ALIGN="LEFT" BGCOLOR="white">old_value, new_value</TD></TR></TABLE>>]
+r [label=<<TABLE BORDER="0" CELLBORDER="0" CELLSPACING="0" CELLPADDING="9" BGCOLOR="white"><TR><TD ALIGN="LEFT" BGCOLOR="#066C64"><FONT COLOR="white"><B>resolutions</B></FONT></TD></TR><TR><TD PORT="f0" ALIGN="LEFT" BGCOLOR="white">PK  resolution_id</TD></TR><TR><TD PORT="f1" ALIGN="LEFT" BGCOLOR="#EFF1F9">ticket_id</TD></TR><TR><TD PORT="f2" ALIGN="LEFT" BGCOLOR="white">resolved_by</TD></TR><TR><TD PORT="f3" ALIGN="LEFT" BGCOLOR="#EFF1F9">resolution_text</TD></TR><TR><TD PORT="f4" ALIGN="LEFT" BGCOLOR="white">resolution_time_minutes</TD></TR><TR><TD PORT="f5" ALIGN="LEFT" BGCOLOR="#EFF1F9">feedback_rating</TD></TR><TR><TD PORT="f6" ALIGN="LEFT" BGCOLOR="white">feedback_comment</TD></TR></TABLE>>]
+edge [arrowhead=crow]
+d -> u:f3:w
+d -> i:f2:w
+d -> t:f2:w
+u -> t:f3:w
+u -> t:f4:w
+u -> h:f2:w
+u -> r:f2:w
+t -> h:f1:w
+t -> r:f1:w
+}

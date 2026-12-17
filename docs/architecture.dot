@@ -1,0 +1,20 @@
+digraph TicketIQ {
+ graph [rankdir=LR,bgcolor="#F7F8FC",pad=0.32,nodesep=.45,ranksep=.8, fontname="DejaVu Sans",dpi=165]
+ node [shape=plain,fontname="DejaVu Sans",fontsize=13,fontcolor="#263354"]
+ edge [fontname="DejaVu Sans",fontsize=10,fontcolor="#425372",color="#8495B0",penwidth=1.4,arrowsize=.7]
+ui [label=<<TABLE BORDER="0" CELLBORDER="0" CELLSPACING="0" CELLPADDING="9" BGCOLOR="white"><TR><TD ALIGN="LEFT" BGCOLOR="#1E294A"><FONT COLOR="white"><B>TicketIQ web app</B></FONT></TD></TR><TR><TD PORT="f0" ALIGN="LEFT" BGCOLOR="white">Employee workspace</TD></TR><TR><TD PORT="f1" ALIGN="LEFT" BGCOLOR="#EFF1F9">Engineer queue</TD></TR><TR><TD PORT="f2" ALIGN="LEFT" BGCOLOR="white">Admin dashboard</TD></TR></TABLE>>]
+api [label=<<TABLE BORDER="0" CELLBORDER="0" CELLSPACING="0" CELLPADDING="9" BGCOLOR="white"><TR><TD ALIGN="LEFT" BGCOLOR="#4435A3"><FONT COLOR="white"><B>Flask API</B></FONT></TD></TR><TR><TD PORT="f0" ALIGN="LEFT" BGCOLOR="white">Session and role checks</TD></TR><TR><TD PORT="f1" ALIGN="LEFT" BGCOLOR="#EFF1F9">Ticket ownership</TD></TR><TR><TD PORT="f2" ALIGN="LEFT" BGCOLOR="white">Input validation</TD></TR></TABLE>>]
+work [label=<<TABLE BORDER="0" CELLBORDER="0" CELLSPACING="0" CELLPADDING="9" BGCOLOR="white"><TR><TD ALIGN="LEFT" BGCOLOR="#4435A3"><FONT COLOR="white"><B>Ticket workflow</B></FONT></TD></TR><TR><TD PORT="f0" ALIGN="LEFT" BGCOLOR="white">Workload assignment</TD></TR><TR><TD PORT="f1" ALIGN="LEFT" BGCOLOR="#EFF1F9">Status and history</TD></TR><TR><TD PORT="f2" ALIGN="LEFT" BGCOLOR="white">Resolution and feedback</TD></TR></TABLE>>]
+ml [label=<<TABLE BORDER="0" CELLBORDER="0" CELLSPACING="0" CELLPADDING="9" BGCOLOR="white"><TR><TD ALIGN="LEFT" BGCOLOR="#4435A3"><FONT COLOR="white"><B>Local NLP</B></FONT></TD></TR><TR><TD PORT="f0" ALIGN="LEFT" BGCOLOR="white">Department and priority</TD></TR><TR><TD PORT="f1" ALIGN="LEFT" BGCOLOR="#EFF1F9">Similar ticket search</TD></TR></TABLE>>]
+report [label=<<TABLE BORDER="0" CELLBORDER="0" CELLSPACING="0" CELLPADDING="9" BGCOLOR="white"><TR><TD ALIGN="LEFT" BGCOLOR="#4435A3"><FONT COLOR="white"><B>Analytics</B></FONT></TD></TR><TR><TD PORT="f0" ALIGN="LEFT" BGCOLOR="white">Latest resolution per ticket</TD></TR><TR><TD PORT="f1" ALIGN="LEFT" BGCOLOR="#EFF1F9">Admin-only reporting</TD></TR></TABLE>>]
+db [label=<<TABLE BORDER="0" CELLBORDER="0" CELLSPACING="0" CELLPADDING="9" BGCOLOR="white"><TR><TD ALIGN="LEFT" BGCOLOR="#066C64"><FONT COLOR="white"><B>MySQL</B></FONT></TD></TR><TR><TD PORT="f0" ALIGN="LEFT" BGCOLOR="white">Users and departments</TD></TR><TR><TD PORT="f1" ALIGN="LEFT" BGCOLOR="#EFF1F9">Tickets and history</TD></TR><TR><TD PORT="f2" ALIGN="LEFT" BGCOLOR="white">Resolutions and incidents</TD></TR></TABLE>>]
+files [label=<<TABLE BORDER="0" CELLBORDER="0" CELLSPACING="0" CELLPADDING="9" BGCOLOR="white"><TR><TD ALIGN="LEFT" BGCOLOR="#066C64"><FONT COLOR="white"><B>Local model files</B></FONT></TD></TR><TR><TD PORT="f0" ALIGN="LEFT" BGCOLOR="white">department.joblib</TD></TR><TR><TD PORT="f1" ALIGN="LEFT" BGCOLOR="#EFF1F9">priority.joblib</TD></TR></TABLE>>]
+ui -> api [label=" HTTP / JSON "]
+api -> work
+api -> ml
+api -> report
+work -> db [label=" read / write "]
+ml -> db [label=" own tickets "]
+ml -> files [label=" load "]
+report -> db [label=" read "]
+}

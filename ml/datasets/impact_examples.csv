@@ -1,0 +1,49 @@
+priority,impact
+low,Minor cosmetic issue with no impact on my work
+low,Please handle this whenever convenient
+low,This is just a question about a spare device
+low,Everything works normally and I can wait until next month
+low,Small inconvenience only and nothing is blocked
+low,This is not urgent and no action is needed today
+low,Optional change when you have time
+low,No rush because I can still do my job normally
+low,Only noticed this on an unused test system
+low,No business impact at all
+low,This can wait until routine maintenance
+low,Minor annoyance with no effect on productivity
+medium,One user affected and there is a temporary fix
+medium,The backup works but adds ten minutes per task
+medium,Work is slower but I can manage with an alternative
+medium,Only my account is affected and I have a workaround
+medium,Daily tasks take longer than usual
+medium,The manual process lets us continue for now
+medium,I am using a spare machine while waiting for a fix
+medium,It delays my reports but they can still be delivered
+medium,Some features fail but I can keep working
+medium,There is a workaround that slows me down
+medium,I can use another browser for now
+medium,An alternative is available although less convenient
+high,My whole team is blocked on an urgent delivery
+high,This prevents me from completing work due today
+high,The payroll team cannot meet the deadline
+high,Urgent client meeting starts in ten minutes
+high,No workaround and the deadline is in an hour
+high,Several team members are unable to work today
+high,Our department cannot process urgent requests
+high,My shift is blocked and there is no alternative
+high,Client presentation is at risk today
+high,We cannot finish time sensitive work before cutoff
+high,A team of ten is idle and needs help immediately
+high,Staff in one office have stopped work ahead of a deadline
+critical,All customers are unable to place orders
+critical,Production outage affects the entire company
+critical,Every site has lost service and operations are halted
+critical,The entire organization is offline
+critical,All live transactions are failing across every region
+critical,Production is down for every customer
+critical,Company wide service outage with no fallback
+critical,All stores have stopped taking payments
+critical,No customers can access our live service
+critical,Every office is down and all operations have stopped
+critical,Total loss of production service across the business
+critical,All branches are offline with no backup

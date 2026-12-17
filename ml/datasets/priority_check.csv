@@ -1,0 +1,25 @@
+priority,text
+low,Printer label is faded but printouts are fine. No rush.
+low,Can I change the Outlook theme when you have time?
+low,The old VPN shortcut is still visible. Cosmetic only.
+low,Keyboard on a retired laptop is missing a key. This can wait.
+low,Database console font looks odd. My work is unaffected.
+low,Wi-Fi name has a typo and there is no business impact.
+medium,Outlook search is slow. I can find messages manually for now.
+medium,My laptop battery is weak so I am using a charger all day.
+medium,VPN is intermittent but the backup connection lets me continue.
+medium,The PDF tool fails and our workaround takes twice as long.
+medium,My login only works in another browser.
+medium,Slow SQL queries delay reports but I can still send them.
+high,Payroll closes in twenty minutes and our team cannot log in.
+high,My laptop is dead before an urgent client call and I have no spare.
+high,Email has failed for our sales team with orders due today.
+high,A database lock is blocking our department ahead of the deadline.
+high,VPN outage prevents five agents from starting their shift.
+high,My presentation software crashed just before the client meeting.
+critical,Cloud failure has taken all stores offline nationwide.
+critical,The checkout database is down and no customer can pay.
+critical,A login outage has locked out the entire company.
+critical,Every branch lost its network and business has halted.
+critical,The production app crashed for all users across all regions.
+critical,Mail delivery has stopped worldwide and all company operations are frozen.
